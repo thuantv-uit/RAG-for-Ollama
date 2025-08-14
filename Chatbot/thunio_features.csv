@@ -1,0 +1,12 @@
+Feature,Description
+"Create Board","Allows users to create a new board to organize tasks for a specific project. Users can name the board and set its visibility (public or private)."
+"Create Column","Enables users to add columns to a board to represent different stages or categories, such as 'To Do', 'In Progress', or 'Done'."
+"Create Card","Allows users to create individual task cards within a column. Each card can include a title, description, due date, and attachments."
+"Invite User to Board","Permits the board owner to invite other users to collaborate on the board, granting them access to view and edit tasks."
+"Invite User to Column","Enables the board owner to invite specific users to a particular column, restricting their access to tasks within that column."
+"Edit Board","Allows users to modify the board's name, description, or visibility settings."
+"Edit Column","Enables users to rename or reposition a column within a board."
+"Edit Card","Permits users to update a card's title, description, due date, or attachments."
+"Delete Board","Allows the board owner to permanently delete a board and all its contents."
+"Delete Column","Enables users to remove a column from a board, moving its cards to another column or deleting them."
+"Delete Card","Permits users to delete a specific task card from a column."
